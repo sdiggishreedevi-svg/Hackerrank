@@ -1,15 +1,19 @@
 # HackerRank – 3rd Semester Portfolio
 
 **Course:** B.Tech – Information Science and Engineering  
-**Language:** Python 3  
+**Semester:** 3rd Semester  
+**Programming Language:** Python 3  
 **Platform:** HackerRank
 
 ## HackerRank Profile
-[Add your HackerRank profile link here]
+
+[View my HackerRank Profile](PASTE_YOUR_HACKERRANK_PROFILE_LINK_HERE)
 
 ## Problems Solved
 
-| No. | Problem | Time Complexity | Space Complexity |
+The following five mandatory problems were completed as part of the academic activity.
+
+| No. | Problem Name | Time Complexity | Space Complexity |
 |---|---|---|---|
 | 1 | Diagonal Difference | O(n) | O(1) |
 | 2 | Dynamic Array | O(1) average per query | O(n + q) |
@@ -19,14 +23,51 @@
 
 ## Accepted Submissions
 
-Screenshots of accepted HackerRank submissions will be added here.
+Screenshots of the accepted HackerRank submissions:
 
-## Badges
+1. [Diagonal Difference](diagonal-difference.png)
+2. [Dynamic Array](Dynamic%20Array.png)
+3. [Time Conversion](Time%20conversion.png)
+4. [Compare the Triplets](compare%20the%20triplets.png)
+5. [Sparse Arrays](Sparse%20Arrays.png)
 
-Screenshot of HackerRank badges will be added here.
+## Badges and Achievements
+
+HackerRank badge screenshots will be added here after achieving the required badge level.
 
 ## About This Project
 
-This repository contains solutions to five mandatory HackerRank problems completed as part of the 3rd Semester academic activity. Each solution is written in Python 3 and follows the HackerRank problem requirements.
+This repository contains five mandatory HackerRank problem solutions completed as part of the 3rd Semester academic activity.
 
-The programs use
+All programs are written in Python 3 and follow the HackerRank problem requirements. The solutions use programming concepts such as loops, conditional statements, lists, and dictionaries.
+
+Time and space complexity are included to understand the efficiency of each solution.
+
+## Repository Structure
+
+```text
+HackerRank/
+│
+├── Diagonal-Difference/
+│   └── solution.py
+│
+├── Dynamic-Array/
+│   └── solution.py
+│
+├── Time-Conversion/
+│   └── solution.py
+│
+├── Compare-the-Triplets/
+│   └── solution.py
+│
+├── Sparse-Arrays/
+│   └── solution.py
+│
+├── diagonal-difference.png
+├── Dynamic Array.png
+├── Time conversion.png
+├── compare the triplets.png
+├── Sparse Arrays.png
+│
+└── README.md
+```
