@@ -33,7 +33,11 @@ Screenshots of the accepted HackerRank submissions:
 
 ## Badges and Achievements
 
-HackerRank badge screenshots will be added here after achieving the required badge level.
+## Python Badge
+
+Achieved 3-Star Badge in Python on HackerRank.
+
+![Python 3-Star Badge](python-3-star-badge.png)
 
 ## About This Project
 
